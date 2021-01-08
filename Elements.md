@@ -38,3 +38,13 @@
 ## 使用技術（暫定）
 
 - Go or Scala or Rust
+
+# Library for Core API
+
+## 役割
+
+- Core API の機能の抽象化ライブラリ
+
+## 使用技術
+
+- Web App N で使用している言語・技術に合わせる
