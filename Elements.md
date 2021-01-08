@@ -28,3 +28,13 @@
 ## 使用技術（暫定）
 
 - Golang
+
+# Web App 2
+
+## 役割
+- Core API を利用するクライアントの管理
+  - トークン発行，管理
+
+## 使用技術（暫定）
+
+- Go or Scala or Rust
