@@ -12,6 +12,9 @@
 - [API Reference](https://docs.rs/actix-web/3.3.2/actix_web/) 
 - [Examples](https://github.com/actix/examples)
 
+# Diesel (Database)
+- [Getting Started](https://diesel.rs/guides/getting-started/)
+
 # deadpool_postgres
 
 - [deadpool_postgres](https://docs.rs/deadpool-postgres/0.7.0/deadpool_postgres/)
