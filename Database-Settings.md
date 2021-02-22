@@ -9,3 +9,6 @@ $ docker cp  ./sql/schema.sql test-postgres2:/docker-entrypoint-initdb.d/schema.
 ```sh
 $ docker exec test-postgres2 psql -U prochart -f docker-entrypoint-initdb.d/schema.sql
 ```
+
+- [初期設定](https://qiita.com/sibakenY/items/407b721ad1bd0975bd00)
+- [プロジェクトの設定](https://github.com/actix/examples/tree/master/async_pg)
