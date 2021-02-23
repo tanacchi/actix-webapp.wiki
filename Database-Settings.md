@@ -19,9 +19,9 @@ $ docker exec test-postgres2 psql -U prochart -f docker-entrypoint-initdb.d/sche
    '<>' 内は各自で設定
   ```ini
   SERVER_ADDR=0.0.0.0:8080
-  PG.USER=<username>
-  PG.PASSWORD=<password>
-  PG.HOST=localhost
+  PG.USER=postgres
+  PG.PASSWORD=password
+  PG.HOST=db
   PG.PORT=5432
   PG.DBNAME=testing_db
   PG.POOL.MAX_SIZE=16
